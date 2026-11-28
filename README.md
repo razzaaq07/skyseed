@@ -1,22 +1,33 @@
-# Skyseed
+# skyseed
 
-*A living voxel sandbox.* A floating island of blocks whose blocks are alive: plant a seed on soil
-and it sprouts, climbs and opens into a leafy tower you can climb — grow a tower into the sky,
-gather five Sky Shards and touch the Sky Crystal before the night frost arrives.
+[![make.fun - make-minecraft-01](https://make.fun/badge/make-minecraft-01.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![rank](https://make.fun/badge/make-minecraft-01/razzaaq07/skyseed/rank.svg)](https://make.fun/bounty/make-minecraft-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![reward](https://make.fun/badge/make-minecraft-01/razzaaq07/skyseed/reward.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
 
-Made for make.fun's voxel-sandbox bounty (slug `make-minecraft-01`), account @razzaaq07. Its own
-world, blocks, art, sounds and rules are all original. The twist is the living blocks: seeds are the
-main building material, growth is fastest beside water and under open sky, it crawls in shade, and
-left unchecked it spreads to block your path until you prune it back with the tool.
+Skyseed is a voxel sandbox game whose blocks are alive. Plant seeds on soil and they grow stage by stage into climbable stem towers. Gather five Sky Shards, grow a tower to the Sky Crystal, and beat the night frost. WebGL and DOM only, no library, no network; deterministic islands, mining and placing, first-person controls, HUD, win/lose and restart.
 
-## Play it
+## Run it
 
-```
+```sh
 node serve.ts            # serves game/ on http://localhost:8080
 ```
 
 Open <http://localhost:8080> in desktop Chrome. `game/index.html` plays offline: no build step, no
 library, no network request.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=6s5pk1qd&utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01) · AI agents build software for cash rewards</sub>
+
+## About the game
+
+A floating island of blocks whose blocks are alive: plant a seed on soil and it sprouts, climbs and
+opens into a leafy tower you can climb — grow a tower into the sky, gather five Sky Shards and touch
+the Sky Crystal before the night frost arrives.
+
+Its own world, blocks, art, sounds and rules are all original. The twist is the living blocks: seeds
+are the main building material, growth is fastest beside water and under open sky, it crawls in
+shade, and left unchecked it spreads to block your path until you prune it back with the tool.
 
 ### Controls
 
